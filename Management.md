@@ -31,9 +31,9 @@ ObjectNameのドメイン名は org.seasar.mayaa です。
 |-------------|----------------------------------------------|
 | （なし）     | |
 
-#### 属性・操作 (type=CacheControl)
+#### 属性・操作 (type=MayaaEngine)
 
-実装インタフェース: org.seasar.mayaa.management.CacheControlMXBean
+実装インタフェース: org.seasar.mayaa.management.MayaaEngineMXBean
 
 | 属性名         | 説明                              |  変更可  |
 |---------------|-----------------------------------|--------|
